@@ -2,7 +2,7 @@
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='djcbmmdkbegkffjkngbncpipogmpageh'>
     <updatecheck
-      codebase='https://drive.google.com/uc?export=download&id=1E5s2mu7AcaoWeN1zSkyk7Ka5A3MhEYvC'
+      codebase='https://alexandrekrauth.github.io/hess-extension/hess-gdrive-extension.crx'
       version='1.0' />
   </app>
 </gupdate>
